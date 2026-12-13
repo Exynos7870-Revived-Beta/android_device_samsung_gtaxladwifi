@@ -1,6 +1,6 @@
-# TWRP for the Samsung Galaxy J6
+# TWRP for the Samsung Galaxy Tab Advanced2
 
-TWRP device tree for Samsung Galaxy J6 (`gtaxladwifi`), based on the TWRP AOSP 12.1 manifest.
+TWRP device tree for Samsung Galaxy Tab Advanced2 (`gtaxladwifi`, Exynos 7870), based on Android 12.1.
 
 ## Build
 ```bash
