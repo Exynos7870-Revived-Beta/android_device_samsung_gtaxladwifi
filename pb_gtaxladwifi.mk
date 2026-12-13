@@ -20,7 +20,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 
 # Inherit some common TWRP stuff
-$(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/pb/config/common.mk)
 
 PRODUCT_RELEASE_NAME := gtaxladwifi
 
@@ -29,7 +29,7 @@ PRODUCT_HOST_PACKAGES += dtbhtoolExynos
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := gtaxladwifi
-PRODUCT_NAME := twrp_gtaxladwifi
+PRODUCT_NAME := pb_gtaxladwifi
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := Samsung Galaxy Tab Advanced2
 PRODUCT_MANUFACTURER := samsung
